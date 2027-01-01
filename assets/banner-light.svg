@@ -1,0 +1,53 @@
+<svg width="1280" height="240" viewBox="0 0 1280 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Soroush — Web &amp; WordPress Engineering, AI, Big Data, Web3">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1280" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="accent-light" x1="64" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="0.82" cy="0.35" r="0.45">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0F172A" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="240" rx="16" fill="url(#bg-light)"/>
+  <rect width="1280" height="240" rx="16" fill="url(#grid-light)"/>
+  <rect width="1280" height="240" rx="16" fill="url(#glow-light)"/>
+  <rect x="0.5" y="0.5" width="1279" height="239" rx="15.5" stroke="#E2E8F0"/>
+
+  <!-- Subtle node network decoration -->
+  <g stroke="#4F46E5" stroke-opacity="0.22" stroke-width="1.2">
+    <line x1="940" y1="68" x2="1032" y2="112"/>
+    <line x1="1032" y1="112" x2="1128" y2="74"/>
+    <line x1="1032" y1="112" x2="1088" y2="178"/>
+    <line x1="1128" y1="74" x2="1196" y2="146"/>
+    <line x1="1088" y1="178" x2="1196" y2="146"/>
+    <line x1="940" y1="68" x2="982" y2="164"/>
+    <line x1="982" y1="164" x2="1088" y2="178"/>
+  </g>
+  <g>
+    <circle cx="940" cy="68" r="4" fill="#0284C7" fill-opacity="0.85"/>
+    <circle cx="1032" cy="112" r="5" fill="#4F46E5" fill-opacity="0.9"/>
+    <circle cx="1128" cy="74" r="3.5" fill="#7C3AED" fill-opacity="0.85"/>
+    <circle cx="1088" cy="178" r="4" fill="#0284C7" fill-opacity="0.75"/>
+    <circle cx="1196" cy="146" r="4.5" fill="#4F46E5" fill-opacity="0.8"/>
+    <circle cx="982" cy="164" r="3" fill="#64748B" fill-opacity="0.55"/>
+  </g>
+
+  <!-- Accent bar -->
+  <rect x="64" y="64" width="64" height="3.5" rx="2" fill="url(#accent-light)"/>
+
+  <!-- Typography -->
+  <text x="64" y="122" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">Soroush</text>
+  <text x="64" y="160" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="0.2">Web &amp; WordPress Developer  &#183;  AI  &#183;  Big Data  &#183;  Web3</text>
+  <text x="64" y="192" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" letter-spacing="0.6">@soroushwarp  //  performance &#183; security &#183; clean architecture</text>
+</svg>
