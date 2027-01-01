@@ -40,14 +40,14 @@
 ### Stack &amp; Domains
 
 <p>
-  <img src="https://img.shields.io/badge/WordPress-0F172A?style=for-the-badge&logo=wordpress&logoColor=38BDF8" alt="WordPress">
-  <img src="https://img.shields.io/badge/WooCommerce-0F172A?style=for-the-badge&logo=woocommerce&logoColor=A78BFA" alt="WooCommerce">
-  <img src="https://img.shields.io/badge/PHP-0F172A?style=for-the-badge&logo=php&logoColor=818CF8" alt="PHP">
-  <img src="https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=F97316" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css&logoColor=38BDF8" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Cloudflare-0F172A?style=for-the-badge&logo=cloudflare&logoColor=FB923C" alt="Cloudflare">
-  <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F87171" alt="Git">
+  <img src="https://img.shields.io/badge/WordPress-0F172A?style=flat-square&logo=wordpress&logoColor=38BDF8" alt="WordPress">
+  <img src="https://img.shields.io/badge/WooCommerce-0F172A?style=flat-square&logo=woocommerce&logoColor=A78BFA" alt="WooCommerce">
+  <img src="https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=818CF8" alt="PHP">
+  <img src="https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=F97316" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css&logoColor=38BDF8" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=FACC15" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Cloudflare-0F172A?style=flat-square&logo=cloudflare&logoColor=FB923C" alt="Cloudflare">
+  <img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F87171" alt="Git">
 </p>
 
 <p>
